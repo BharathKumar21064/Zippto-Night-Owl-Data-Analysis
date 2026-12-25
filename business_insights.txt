@@ -1,0 +1,7 @@
+1. Bengaluru generated the highest Net GMV among the four cities.
+2. Mumbai ranked second in Net GMV, showing strong order revenue.
+3. Bengaluru and Mumbai recorded positive total contributions, while Hyderabad and Gurugram recorded negative contributions.
+4. Day orders contributed 79.69% of orders, while night orders contributed 20.31%.
+5. Day orders recorded a higher Average Order Value than night orders.
+6. Delivery performance should be evaluated separately for day and night operations to identify service gaps.
+7. The free-delivery experiment group recorded a 9.92% higher average night-order frequency per assigned user than the control group.
