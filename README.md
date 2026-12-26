@@ -134,6 +134,26 @@ jupyter notebook
 - Insight Generation
 - Python Programming
 
+
+---
+
+## Power BI Dashboard
+
+An interactive Power BI dashboard developed to analyze Zippto Night Owl's food delivery business.
+
+### Dashboard Features
+- Business Overview
+- Customer & City Analysis
+- Delivery Performance
+- Hourly Order Distribution
+- Delivery Delay Analysis
+
+### Tools Used
+- Microsoft Power BI
+- DAX
+
+[View Power BI Dashboard](Round_2_PowerBI/Zippto_Night_Owl.pbix)
+
 ## 🏁 Conclusion
 
 This project demonstrates the use of Python-based data analytics to understand customer behaviour, evaluate business performance, and identify opportunities for operational improvement.
