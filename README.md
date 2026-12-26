@@ -137,6 +137,61 @@ jupyter notebook
 
 ---
 
+# SQL Analysis – Zippto Night Owl
+
+## Project Overview
+This folder contains SQL queries developed to analyze the Zippto Night Owl food delivery dataset. SQL was used to extract, aggregate, and analyze business data to identify meaningful operational insights.
+
+## Objectives
+- Analyze total orders and revenue.
+- Identify top-performing cities.
+- Evaluate customer ordering patterns.
+- Analyze store performance.
+- Examine rider performance.
+- Understand delivery time and delays.
+- Identify business trends and opportunities.
+
+## SQL Concepts Used
+- SELECT statements
+- WHERE conditions
+- GROUP BY and ORDER BY
+- Aggregate functions (COUNT, SUM, AVG)
+- DISTINCT
+- JOINS
+- Subqueries
+- CASE statements
+- Date and time functions
+
+## Dataset Tables
+- Orders
+- Customers
+- Stores
+- Riders
+- Experiment Assignment
+- Cost Rider by Hour
+- Cost Sheet
+
+## Key Business Insights
+SQL queries help identify:
+- Revenue contribution across cities.
+- Customer purchasing patterns.
+- High-performing stores.
+- Rider workload distribution.
+- Delivery performance.
+- Operational cost patterns.
+
+## Tools Used
+- SQL
+- SQLite
+- Jupyter Notebook
+
+## Project Outcome
+This SQL analysis demonstrates practical database querying skills and the ability to transform raw food-delivery data into useful business insights for decision-making.
+
+**Project:** Zippto Night Owl – Food Delivery Business Analytics
+
+
+
 ## Power BI Dashboard
 
 An interactive Power BI dashboard developed to analyze Zippto Night Owl's food delivery business.
